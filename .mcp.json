@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "slottrip": {
+      "type": "http",
+      "url": "https://slottrip.com/mcp"
+    }
+  }
+}

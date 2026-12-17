@@ -1,0 +1,14 @@
+{
+  "name": "slottrip",
+  "displayName": "SlotTrip",
+  "version": "1.0.0",
+  "description": "Plan trips with Claude on one shared itinerary your family or group also sees and edits: flights, hotels, meals, tours and travel time hour by hour, with costs, to-dos, packing and city guides.",
+  "author": { "name": "SlotTrip", "url": "https://slottrip.com" },
+  "homepage": "https://slottrip.com/agents/",
+  "license": "MIT",
+  "keywords": [
+    "travel", "trip planner", "trip planning", "itinerary", "travel itinerary", "vacation", "holiday",
+    "family travel", "group travel", "shared itinerary", "flights", "hotels", "restaurants", "things to do",
+    "city guide", "travel budget", "points and miles", "packing list", "road trip", "travel planner"
+  ]
+}
